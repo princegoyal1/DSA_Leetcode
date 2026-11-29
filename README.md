@@ -51,4 +51,8 @@
 |  |
 | ------- |
 | [0145-binary-tree-postorder-traversal](https://github.com/princegoyal1/DSA_Leetcode/tree/master/0145-binary-tree-postorder-traversal) |
+## Linked List
+|  |
+| ------- |
+| [0092-reverse-linked-list-ii](https://github.com/princegoyal1/DSA_Leetcode/tree/master/0092-reverse-linked-list-ii) |
 <!---LeetCode Topics End-->
