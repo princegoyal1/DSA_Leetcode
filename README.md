@@ -59,4 +59,12 @@
 |  |
 | ------- |
 | [0197-rising-temperature](https://github.com/princegoyal1/DSA_Leetcode/tree/master/0197-rising-temperature) |
+## Dynamic Programming
+|  |
+| ------- |
+| [0338-counting-bits](https://github.com/princegoyal1/DSA_Leetcode/tree/master/0338-counting-bits) |
+## Bit Manipulation
+|  |
+| ------- |
+| [0338-counting-bits](https://github.com/princegoyal1/DSA_Leetcode/tree/master/0338-counting-bits) |
 <!---LeetCode Topics End-->
