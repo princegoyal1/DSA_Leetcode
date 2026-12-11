@@ -22,10 +22,12 @@
 ## Simulation
 |  |
 | ------- |
+| [2120-execution-of-all-suffix-instructions-staying-in-a-grid](https://github.com/princegoyal1/DSA_Leetcode/tree/master/2120-execution-of-all-suffix-instructions-staying-in-a-grid) |
 | [3264-final-array-state-after-k-multiplication-operations-i](https://github.com/princegoyal1/DSA_Leetcode/tree/master/3264-final-array-state-after-k-multiplication-operations-i) |
 ## String
 |  |
 | ------- |
+| [2120-execution-of-all-suffix-instructions-staying-in-a-grid](https://github.com/princegoyal1/DSA_Leetcode/tree/master/2120-execution-of-all-suffix-instructions-staying-in-a-grid) |
 | [3084-count-substrings-starting-and-ending-with-given-character](https://github.com/princegoyal1/DSA_Leetcode/tree/master/3084-count-substrings-starting-and-ending-with-given-character) |
 ## Counting
 |  |
