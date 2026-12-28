@@ -8,6 +8,7 @@
 ## Array
 |  |
 | ------- |
+| [0046-permutations](https://github.com/princegoyal1/DSA_Leetcode/tree/master/0046-permutations) |
 | [3264-final-array-state-after-k-multiplication-operations-i](https://github.com/princegoyal1/DSA_Leetcode/tree/master/3264-final-array-state-after-k-multiplication-operations-i) |
 | [3903-smallest-stable-index-i](https://github.com/princegoyal1/DSA_Leetcode/tree/master/3903-smallest-stable-index-i) |
 ## Math
@@ -69,4 +70,8 @@
 |  |
 | ------- |
 | [0338-counting-bits](https://github.com/princegoyal1/DSA_Leetcode/tree/master/0338-counting-bits) |
+## Backtracking
+|  |
+| ------- |
+| [0046-permutations](https://github.com/princegoyal1/DSA_Leetcode/tree/master/0046-permutations) |
 <!---LeetCode Topics End-->
